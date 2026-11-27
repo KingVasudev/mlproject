@@ -1,11 +1,12 @@
-# Python virtual environment
+# Python generated files
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
 venv/
 .venv/
 
-# Python cache
+# Cache
 __pycache__/
 *.pyc
-*.pyo
-
-# Environment files
-.env
