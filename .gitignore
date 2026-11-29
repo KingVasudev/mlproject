@@ -4,6 +4,7 @@ build/
 dist/
 
 # Virtual environment
+.artifacts
 venv/
 .venv/
 
